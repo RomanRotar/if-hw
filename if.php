@@ -1,13 +1,13 @@
 <?php
 // 1. Проверка, являются ли три числа последовательными членами арифметической прогрессии
-function ArithmeticProgression($a, $b, $c) {
+function arithmeticProgression($a, $b, $c) {
     return (($b - $a) == ($c - $b));
 }
 
 $a = 1; 
 $b = 2; 
 $c = 3; 
-if (ArithmeticProgression($a, $b, $c)) {
+if (arithmeticProgression($a, $b, $c)) {
     echo "Заданные числа $a, $b, $c являются последовательными членами арифметической прогрессии.\n";
 } else {
     echo "Заданные числа $a, $b, $c НЕ являются последовательными членами арифметической прогрессии.\n";
@@ -15,7 +15,7 @@ if (ArithmeticProgression($a, $b, $c)) {
 
 
 // 2. Определение вида треугольника по длинам сторон
-function TriangleType($a, $b, $c) {
+function triangleType($a, $b, $c) {
     if ($a == $b && $b == $c) {
         return "Равносторонний";
     } elseif ($a == $b || $b == $c || $a == $c) {
@@ -29,11 +29,11 @@ $s1 = 3;
 $s2 = 4; 
 $s3 = 5; 
 
-echo "Тип треугольника: " . TriangleType($s1, $s2, $s3) . "\n";
+echo "Тип треугольника: " . triangleType($s1, $s2, $s3) . "\n";
 
 
 // 3. Количество дней в месяце (не високосный год)
-function DaysInMonth($month) {
+function daysInMonth($month) {
     $monthDays = [
         1 => 31,
         2 => 28,
@@ -53,6 +53,6 @@ function DaysInMonth($month) {
 
 $month_number = 6; 
 
-echo "Количество дней: " . DaysInMonth($month_number) . "\n";
+echo "Количество дней: " . daysInMonth($month_number) . "\n";
 
 ?>
